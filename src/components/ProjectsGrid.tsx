@@ -48,6 +48,8 @@ const PROJECTS: Project[] = [
       "A manuscript for this project is currently being drafted in collaboration with two Rutgers University professors from the Department of Mechanical & Aerospace Engineering and Department of Plant Biology.",
     ],
     tags: ["RandomForest", "XGBoost", "LightGBM", "Time Series"],
+    href: "https://github.com/massadraza/Dollar-Spot-Two-Stage-Model-docs",
+    hrefLabel: "View on GitHub",
   },
   {
     date: "Jan 2026",
