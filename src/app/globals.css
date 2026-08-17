@@ -602,25 +602,17 @@ h3 {
 }
 
 /* Projects */
-.project-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-}
-
-@media (max-width: 700px) {
-  .project-grid {
-    grid-template-columns: 1fr;
-  }
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .project-card {
-  display: block;
-  text-decoration: none;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 6px;
-  padding: 20px;
+  padding: 24px 26px;
   transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -630,26 +622,70 @@ h3 {
   box-shadow: 0 8px 24px color-mix(in srgb, var(--accent) 12%, transparent);
 }
 
+.project-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
 .project-card-date {
-  display: block;
   font-family: var(--mono);
   font-size: 0.7rem;
   color: var(--accent);
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  margin-bottom: 8px;
+}
+
+.project-card-org {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.project-card-org::before {
+  content: "· ";
 }
 
 .project-card h3 {
-  margin: 0 0 8px;
-  font-size: 1.1rem;
+  margin: 0 0 14px;
+  font-size: 1.15rem;
+  max-width: 60ch;
 }
 
-.project-card p {
-  margin: 0 0 12px;
+.project-bullets {
+  list-style: none;
+  margin: 0 0 18px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.project-bullets li {
+  position: relative;
+  padding-left: 18px;
   color: var(--muted);
-  font-size: 0.9rem;
-  line-height: 1.5;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  max-width: 74ch;
+}
+
+.project-bullets li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-family: var(--mono);
+}
+
+.project-card-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
 }
 
 .project-tags {
@@ -668,6 +704,18 @@ h3 {
   border: 1px solid var(--line);
   border-radius: 4px;
   padding: 2px 8px;
+}
+
+.project-card-link {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.project-card-link:hover {
+  text-decoration: underline;
 }
 
 /* Now */
