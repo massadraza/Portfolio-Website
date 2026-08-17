@@ -1,7 +1,7 @@
 import ThreeBackground from "./ThreeBackground";
 import DagHero from "./DagHero";
 
-const TITLE_WORDS = "I build pipelines that turn research into production.".split(" ");
+const TITLE_WORDS = "I ship AI agents that run in production, not just in notebooks.".split(" ");
 
 export default function Hero() {
   return (
