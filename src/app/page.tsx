@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import Timeline from "@/components/Timeline";
 import PipelineStory from "@/components/PipelineStory";
 import ProjectsGrid from "@/components/ProjectsGrid";
+import Skills from "@/components/Skills";
 import Now from "@/components/Now";
 import About from "@/components/About";
 import Footer from "@/components/Footer";
@@ -18,6 +19,7 @@ export default function Home() {
         <Timeline />
         <PipelineStory />
         <ProjectsGrid />
+        <Skills />
         <Now />
         <About />
         <Footer />

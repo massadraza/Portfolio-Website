@@ -7,19 +7,19 @@ const STEPS = [
     stat: "19",
     unit: "node DAG",
     title: "Orchestrate the pipeline with LangGraph",
-    body: "A 19-node, DAG-based pipeline integrates 9 external data sources through the Anthropic and OpenAI APIs, designed to scale to 100+ concurrent users in production — not a single script, a real orchestrated system.",
+    body: "A 19-node Python/LangGraph pipeline runs 10 parallel LLM agents (Anthropic + OpenAI APIs) across weather, pest, herbicide, and news domains, cutting 5–10 hours of manual research and writing per week.",
   },
   {
     stat: "React + FastAPI",
-    unit: "full-stack signup flow",
+    unit: "subscriber platform",
     title: "Build the subscriber-facing surface",
-    body: "A React/TypeScript frontend talks to a FastAPI backend for the newsletter signup flow — form validation, duplicate detection, automated confirmation emails via SendGrid, and one-click unsubscribe, all backed by PostgreSQL.",
+    body: "A React/TypeScript frontend talks to a FastAPI backend for the newsletter signup flow — an admin dashboard and automated SendGrid confirmation emails, backed by PostgreSQL, eligible for 11,000+ ZIP codes across the Northeast and Midwest.",
   },
   {
-    stat: "20+",
-    unit: "data-access functions",
+    stat: "0",
+    unit: "manual handbook lookups",
     title: "Design the data layer",
-    body: "A PostgreSQL + pgvector schema with 20+ data-access functions stores vector embeddings and powers retrieval-augmented lookups across newsletter archives, academic papers, and disease/pest trend data.",
+    body: "PostgreSQL-backed retrieval eliminates manual chemical handbook lookups, delivering zip-specific spray and fungicide guidance across weather, pest, herbicide, and news sources.",
   },
   {
     stat: "3",
@@ -31,7 +31,7 @@ const STEPS = [
     stat: "cron",
     unit: "scheduled production runs",
     title: "Ship it and keep it running",
-    body: "Deployed via Vite/Railway CI/CD with cron-scheduled production runs — the pipeline ships newsletters on its own schedule, unattended.",
+    body: "Deployed with cron-scheduled production runs — the pipeline ships newsletters on its own schedule, unattended, and is designed to scale to 100+ concurrent users.",
   },
 ];
 

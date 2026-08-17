@@ -30,5 +30,9 @@ export default function CustomCursor() {
   }, []);
 
   if (!enabled) return null;
-  return <div ref={dotRef} className="cursor-dot" aria-hidden />;
+  return (
+    <div ref={dotRef} className="cursor-dot" aria-hidden>
+      <span className="cursor-dot-inner" />
+    </div>
+  );
 }

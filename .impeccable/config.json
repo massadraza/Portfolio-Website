@@ -1,0 +1,170 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "codex-grid-background",
+        "value": "*",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:21:28.938Z",
+        "reason": "Mission Control/DAG telemetry direction (user-approved redesign): the hairline grid is the ops-dashboard ground pattern the direction is built on, not decorative filler"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "#000",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:02.129Z",
+        "reason": "Modal scrim: palette-overlay backdrop uses color-mix(#000 60%, transparent) as a neutral darkening layer, not a palette color"
+      },
+      {
+        "rule": "design-system-color",
+        "value": "#2a343a",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:02.174Z",
+        "reason": "DAG hero idle-state stroke: a dimmer one-off between --line and --panel-raised for unlit pipeline nodes/edges, distinct from the resting palette"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "1rem",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:36.740Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "0.82rem",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:36.780Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "0.72rem",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:36.818Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "13px",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:36.857Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "0.92rem",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:36.897Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "8px",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:36.935Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "12px",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:36.974Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "1.6rem",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:37.014Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "0.75rem",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:37.053Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "1.1rem",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:37.093Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "0.8rem",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:37.133Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "1.15rem",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:37.173Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "0.85rem",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:37.215Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "0.9rem",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:37.254Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      },
+      {
+        "rule": "design-system-font-size",
+        "value": "0.78rem",
+        "files": [
+          "src/app/globals.css"
+        ],
+        "createdAt": "2026-08-17T04:28:37.292Z",
+        "reason": "Documented in DESIGN.md Typography > Type Scale as the project's intentional hand-tuned per-component scale; frontmatter schema only holds named roles, not the full literal ramp"
+      }
+    ]
+  }
+}

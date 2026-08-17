@@ -2,6 +2,7 @@ const LINKS = [
   { href: "#timeline", label: "Timeline" },
   { href: "#pipeline-story", label: "How it's built" },
   { href: "#projects", label: "Projects" },
+  { href: "#skills", label: "Skills" },
   { href: "#now", label: "Now" },
   { href: "#about", label: "About" },
 ];

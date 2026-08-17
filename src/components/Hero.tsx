@@ -1,6 +1,5 @@
 import ThreeBackground from "./ThreeBackground";
-import FireworksBurst from "./FireworksBurst";
-import StatsStrip from "./StatsStrip";
+import DagHero from "./DagHero";
 
 const TITLE_WORDS = "I build pipelines that turn research into production.".split(" ");
 
@@ -8,7 +7,6 @@ export default function Hero() {
   return (
     <section className="hero">
       <ThreeBackground />
-      <FireworksBurst />
       <div className="hero-content">
         <p className="hero-eyebrow kinetic-in" style={{ animationDelay: "0ms" }}>
           Hi, I&rsquo;m Massad.
@@ -23,12 +21,11 @@ export default function Hero() {
           ))}
         </h1>
         <p className="hero-pitch kinetic-in" style={{ animationDelay: "620ms" }}>
-          At the Rutgers Turfgrass Pathology Lab I&rsquo;m architecting a distributed,
-          19-node LangGraph pipeline — a full-stack system (React/TypeScript, FastAPI,
-          PostgreSQL + pgvector) that integrates 9 external data sources and is
-          designed to scale to 100+ concurrent users in production. The same lab is
-          also where I built a hybrid disease-forecasting model, a viable alternative
-          to the classic Smith-Kerns baseline on real held-out data.
+          At the Rutgers Turfgrass Pathology Lab I&rsquo;m architecting a 19-node Python/LangGraph
+          pipeline — a full-stack system (React/TypeScript, FastAPI, PostgreSQL) that orchestrates
+          10 parallel LLM agents and is designed to scale to 100+ concurrent users in production.
+          The same lab is also where I built a hybrid disease-forecasting model, a viable
+          alternative to the classic Smith-Kerns baseline on real held-out data.
         </p>
         <div className="hero-links kinetic-in" style={{ animationDelay: "760ms" }}>
           <a href="#pipeline-story">See the pipeline</a>
@@ -37,8 +34,22 @@ export default function Hero() {
           </a>
           <a href="mailto:massad.raza@outlook.com">Contact</a>
         </div>
+        <DagHero />
+        <div className="mini-panel-row">
+          <div className="mini-panel">
+            <h4>Orchestration</h4>
+            <p>19-node LangGraph pipeline, 10 parallel LLM agents across weather, pest, herbicide, and news domains.</p>
+          </div>
+          <div className="mini-panel">
+            <h4>Subscriber Platform</h4>
+            <p>React/TypeScript + FastAPI + PostgreSQL, live in 11,000+ ZIP codes across the Northeast and Midwest.</p>
+          </div>
+          <div className="mini-panel">
+            <h4>Fault Tolerance</h4>
+            <p>Automated retry logic plus plagiarism, cross-check, and citation-audit gates before anything ships.</p>
+          </div>
+        </div>
       </div>
-      <StatsStrip />
     </section>
   );
 }

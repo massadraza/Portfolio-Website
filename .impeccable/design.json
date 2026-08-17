@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-17T00:00:00.000Z",
+  "title": "Design System: Massad Raza Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "bg": { "role": "neutral", "displayName": "Void", "canonical": "#0a0d10", "tonalRamp": ["#05070a", "#0a0d10", "#0f1417", "#141a1e", "#1e262b", "#3a444c", "#7c8791", "#e7edf0"] },
+      "panel": { "role": "neutral", "displayName": "Panel", "canonical": "#0f1417", "tonalRamp": ["#05070a", "#0a0d10", "#0f1417", "#141a1e", "#1e262b", "#3a444c", "#7c8791", "#e7edf0"] },
+      "panel-raised": { "role": "neutral", "displayName": "Panel Raised", "canonical": "#141a1e", "tonalRamp": ["#05070a", "#0a0d10", "#0f1417", "#141a1e", "#1e262b", "#3a444c", "#7c8791", "#e7edf0"] },
+      "line": { "role": "neutral", "displayName": "Line", "canonical": "#1e262b", "tonalRamp": ["#05070a", "#0a0d10", "#0f1417", "#141a1e", "#1e262b", "#3a444c", "#7c8791", "#e7edf0"] },
+      "fg": { "role": "neutral", "displayName": "Fog", "canonical": "#e7edf0", "tonalRamp": ["#05070a", "#0a0d10", "#0f1417", "#141a1e", "#1e262b", "#3a444c", "#7c8791", "#e7edf0"] },
+      "muted": { "role": "neutral", "displayName": "Muted Fog", "canonical": "#7c8791", "tonalRamp": ["#05070a", "#0a0d10", "#0f1417", "#141a1e", "#1e262b", "#3a444c", "#7c8791", "#e7edf0"] },
+      "accent": { "role": "primary", "displayName": "Signal Cyan", "canonical": "#4dd8e0", "tonalRamp": ["#062023", "#0c3438", "#134950", "#1d6169", "#2f8f99", "#4dd8e0", "#8de9ee", "#c9f6f8"] },
+      "accent-dim": { "role": "primary", "displayName": "Signal Cyan (Dim)", "canonical": "#16292b" },
+      "ok": { "role": "semantic-success", "displayName": "Status OK", "canonical": "#3ddc84" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero H1 only." },
+      "body": { "displayName": "Body", "purpose": "Pitch and prose copy across sections." },
+      "data": { "displayName": "Data", "purpose": "The single big stat in the pipeline-story sticky card." },
+      "label": { "displayName": "Label", "purpose": "Eyebrows, nav links, chips, timestamps — always uppercase monospace." }
+    },
+    "shadows": [
+      { "name": "hover-lift", "value": "0 8px 24px color-mix(in srgb, var(--accent) 12%, transparent)", "purpose": "Interactive card hover only (project cards)." },
+      { "name": "overlay", "value": "0 20px 60px rgba(0,0,0,0.5)", "purpose": "Command palette modal only." }
+    ],
+    "motion": [
+      { "name": "dag-pulse", "value": "dagpulse 2.2s ease-in-out infinite", "purpose": "Live DAG node core opacity pulse." },
+      { "name": "dag-dash", "value": "dagdash 1.4s linear infinite", "purpose": "Live DAG edge dashed-stroke forward motion." },
+      { "name": "kinetic-rise", "value": "kinetic-rise 0.5s ease-out forwards", "purpose": "Hero entrance stagger for eyebrow, title words, pitch, links." },
+      { "name": "hover-lift-transition", "value": "transform 0.2s ease, box-shadow 0.2s ease", "purpose": "Project card hover lift." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "600px" },
+      { "name": "md", "value": "640px" },
+      { "name": "lg", "value": "700px" },
+      { "name": "xl", "value": "760px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "DAG Hero",
+      "kind": "custom",
+      "refersTo": "dag-hero",
+      "description": "Animated SVG graph of the 19-node pipeline — live nodes pulse, live edges dash forward, idle nodes/edges stay static gray. The system's signature component.",
+      "html": "<div class=\"ds-dag-hero\"><svg viewBox=\"0 0 300 140\" width=\"300\" height=\"140\"><path class=\"ds-dag-edge-live\" d=\"M30,70 L110,45\"/><path class=\"ds-dag-edge\" d=\"M30,70 L110,95\"/><g><rect class=\"ds-dag-node-live\" x=\"14\" y=\"58\" width=\"32\" height=\"24\" rx=\"4\"/><circle class=\"ds-dag-core\" cx=\"30\" cy=\"70\" r=\"2.5\"/></g><g><rect class=\"ds-dag-node-live\" x=\"94\" y=\"33\" width=\"32\" height=\"24\" rx=\"4\"/><circle class=\"ds-dag-core\" cx=\"110\" cy=\"45\" r=\"2.5\"/></g><g><rect class=\"ds-dag-node\" x=\"94\" y=\"83\" width=\"32\" height=\"24\" rx=\"4\"/></g></svg><div class=\"ds-status-line\"><span class=\"ds-status-dot\"></span>PIPELINE STATUS — NOMINAL</div></div>",
+      "css": ".ds-dag-hero{background:#0f1417;border:1px solid #1e262b;border-radius:6px;padding:16px;} .ds-dag-node{fill:#141a1e;stroke:#2a343a;stroke-width:1.5;} .ds-dag-node-live{fill:#141a1e;stroke:#4dd8e0;stroke-width:1.5;} .ds-dag-core{fill:#4dd8e0;animation:ds-dagpulse 2.2s ease-in-out infinite;} .ds-dag-edge{stroke:#2a343a;stroke-width:1.5;fill:none;} .ds-dag-edge-live{stroke:#4dd8e0;stroke-width:1.5;fill:none;stroke-dasharray:6 6;animation:ds-dagdash 1.4s linear infinite;} @keyframes ds-dagpulse{0%,100%{opacity:.35}50%{opacity:1}} @keyframes ds-dagdash{to{stroke-dashoffset:-24}} .ds-status-line{display:flex;align-items:center;gap:8px;font-family:ui-monospace,monospace;font-size:11px;color:#7c8791;margin-top:12px;text-transform:uppercase;letter-spacing:.04em;} .ds-status-dot{width:7px;height:7px;border-radius:50%;background:#3ddc84;box-shadow:0 0 6px #3ddc84;}"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "refersTo": "project-card",
+      "description": "Flat panel at rest, lifts with a cyan-tinted glow and border-color shift on hover.",
+      "html": "<a class=\"ds-project-card\" href=\"#\"><span class=\"ds-project-date\">JAN 2026</span><h3>StudyBuddy</h3><p>Multi-agent tutoring system on LangGraph + pgvector.</p><ul class=\"ds-project-tags\"><li>React</li><li>FastAPI</li><li>LangGraph</li></ul></a>",
+      "css": ".ds-project-card{display:block;text-decoration:none;background:#0f1417;border:1px solid #1e262b;border-radius:6px;padding:20px;color:#e7edf0;transition:border-color .2s ease,transform .2s ease,box-shadow .2s ease;font-family:-apple-system,Inter,sans-serif;} .ds-project-card:hover{border-color:#4dd8e0;transform:translateY(-2px);box-shadow:0 8px 24px rgba(77,216,224,0.12);} .ds-project-date{display:block;font-family:ui-monospace,monospace;font-size:.7rem;color:#4dd8e0;text-transform:uppercase;letter-spacing:.04em;margin-bottom:8px;} .ds-project-card h3{margin:0 0 8px;font-size:1.1rem;} .ds-project-card p{margin:0 0 12px;color:#7c8791;font-size:.9rem;line-height:1.5;} .ds-project-tags{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:0;} .ds-project-tags li{font-family:ui-monospace,monospace;font-size:10.5px;color:#7c8791;border:1px solid #1e262b;border-radius:4px;padding:2px 8px;}"
+    },
+    {
+      "name": "Skill Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Static monospace tag used for skills and project-tech lists.",
+      "html": "<ul class=\"ds-chips\"><li>Python</li><li>LangGraph</li><li>PostgreSQL/pgvector</li></ul>",
+      "css": ".ds-chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none;} .ds-chips li{font-family:ui-monospace,monospace;font-size:12px;color:#e7edf0;background:#0f1417;border:1px solid #1e262b;border-radius:4px;padding:4px 9px;}"
+    },
+    {
+      "name": "Nav",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Sticky, blurred-glass top nav with a monospace prompt-style brand mark and horizontally-scrolling link row on narrow viewports.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-brand\" href=\"#\">MR</a><div class=\"ds-nav-links\"><a href=\"#\">Timeline</a><a href=\"#\">Projects</a><a href=\"#\">About</a></div></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;background:rgba(10,13,16,0.82);backdrop-filter:blur(10px);border-bottom:1px solid #1e262b;font-family:-apple-system,Inter,sans-serif;} .ds-nav-brand{font-family:ui-monospace,monospace;font-weight:700;font-size:1rem;text-decoration:none;color:#4dd8e0;letter-spacing:.04em;} .ds-nav-brand::before{content:'> ';color:#7c8791;} .ds-nav-links{display:flex;align-items:center;gap:20px;overflow-x:auto;} .ds-nav-links a{text-decoration:none;color:#7c8791;text-transform:uppercase;letter-spacing:.04em;font-size:.72rem;font-family:ui-monospace,monospace;white-space:nowrap;} .ds-nav-links a:hover{color:#4dd8e0;}"
+    },
+    {
+      "name": "Command Palette",
+      "kind": "custom",
+      "refersTo": "palette",
+      "description": "Cmd-K modal for jumping to sections, copying the email, or opening the resume. The system's one true elevated (shadowed) surface.",
+      "html": "<div class=\"ds-palette\"><input class=\"ds-palette-input\" placeholder=\"Jump to a section, copy email, open resume…\"/><ul class=\"ds-palette-list\"><li class=\"ds-palette-item ds-palette-item-active\">Go to: Timeline<span>#timeline</span></li><li class=\"ds-palette-item\">Copy email address<span>massad.raza@outlook.com</span></li></ul></div>",
+      "css": ".ds-palette{width:min(520px,90vw);background:#0f1417;border:1px solid #1e262b;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,0.5);overflow:hidden;font-family:-apple-system,Inter,sans-serif;} .ds-palette-input{width:100%;border:none;outline:none;padding:16px 18px;font-size:1rem;background:transparent;color:#e7edf0;border-bottom:1px solid #1e262b;font-family:ui-monospace,monospace;box-sizing:border-box;} .ds-palette-list{list-style:none;margin:0;padding:6px;} .ds-palette-item{display:flex;justify-content:space-between;gap:12px;padding:10px 12px;border-radius:6px;cursor:pointer;font-size:.9rem;color:#e7edf0;} .ds-palette-item-active{background:#16292b;} .ds-palette-item span{color:#7c8791;font-family:ui-monospace,monospace;font-size:.78rem;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Mission Control",
+    "overview": "The site reads as a live ops-dashboard for a systems engineer: a near-black telemetry ground, a single signal-cyan accent, monospace data type, and a hairline dot-grid that reads as instrument-panel graph paper rather than decoration. The centerpiece is an animated, live-look DAG graph of the actual 19-node pipeline — nodes pulse, edges dash forward — because the person's core claim (\"I build pipelines\") should be demonstrated, not just stated.\n\nThe system rejects two defaults: the warm-cream/serif portfolio look this project shipped with previously, and the generic \"dark hacker terminal\" cliché (green-on-black, scanlines, glitch type). This is calm, professional instrument-panel dark, not horror-movie dark — legible telemetry a recruiter can scan in seconds, not cosplay.",
+    "keyCharacteristics": [
+      "Near-black charcoal ground with a faint cyan dot-grid, like graph paper on an instrument panel",
+      "One accent color only (signal cyan), used sparingly for live/active state, never as a wash",
+      "Monospace for every data point, label, timestamp, and eyebrow; humanist sans for headlines and body prose",
+      "Flat panels at rest; a small lift (translateY + soft glow shadow) appears only as a hover response on interactive cards",
+      "Live, orchestrated motion (the DAG hero, pulsing status dot) stands in for imagery — the interface demonstrates the mechanism it describes"
+    ],
+    "rules": [
+      { "name": "The One Signal Rule", "body": "Cyan marks the thing that is live, active, or actionable — a pulsing node, a hovered link, a stat value. Everything at rest stays in the neutral charcoal scale. If more than one hue is doing work on a given screen, the rule has been broken.", "section": "colors" },
+      { "name": "The Eyebrow Comment Rule", "body": "Every section eyebrow and the hero eyebrow are prefixed with // in monospace, styled like a code comment introducing the block below it — reinforces the engineering-notebook register without resorting to a terminal-prompt cliché throughout the whole page.", "section": "typography" },
+      { "name": "The Flat-Until-Touched Rule", "body": "Nothing casts a shadow at rest. A shadow appearing is always a direct response to interaction (hover) or modality (overlay) — never ambient decoration.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep cyan (--accent) reserved for live/active/hover state — never a resting fill or large background area (The One Signal Rule).",
+      "Do set every label, stat, timestamp, nav link, and chip in the monospace stack; keep headlines and body prose in the sans stack.",
+      "Do keep panels flat at rest and reserve shadow for hover/overlay states only (The Flat-Until-Touched Rule).",
+      "Do use true circles for status/state indicators (timeline nodes, status dot), never a rounded rectangle standing in for a dot.",
+      "Do prefix section eyebrows with // in monospace (The Eyebrow Comment Rule)."
+    ],
+    "donts": [
+      "Don't add gradients, glass/neon glow fills, or a second accent hue — this is a one-signal-color system.",
+      "Don't use pill-shaped (fully rounded) buttons or badges; radius stays at 4-6px (10px only for the command palette modal).",
+      "Don't revert to the warm-cream/amber palette this project shipped with previously, or drift toward a green-on-black \"hacker terminal\" cliché — both are named anti-references for this system.",
+      "Don't put fabricated or dashboard-y stat tiles in the hero; real numbers belong in prose, timeline entries, and the pipeline-story sticky card, not a standalone stat-grid widget."
+    ]
+  }
+}

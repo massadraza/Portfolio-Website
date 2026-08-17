@@ -18,6 +18,17 @@ export default function About() {
         instead of a single model call. I like finishing things enough to put them in
         front of people, which is most of why this site works the way it does.
       </p>
+      <div className="about-edu">
+        <h4>Rutgers University</h4>
+        <p className="about-edu-sub">B.S. Computer Science and Data Science — Expected May 2028</p>
+        <p className="about-edu-meta">
+          <b>GPA</b> 3.82 &nbsp;·&nbsp; <b>Dean&rsquo;s List</b> Fall 2025, Spring 2026
+          <br />
+          <b>Coursework</b> Object-Oriented Programming, Calculus, Data Structures &amp;
+          Algorithms, Discrete Mathematics, Linear Algebra, Probability &amp; Statistics,
+          Computer Architecture
+        </p>
+      </div>
     </section>
   );
 }

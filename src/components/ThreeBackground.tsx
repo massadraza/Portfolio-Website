@@ -31,12 +31,11 @@ export default function ThreeBackground() {
     const geometry = new THREE.BufferGeometry();
     geometry.setAttribute("position", new THREE.BufferAttribute(positions, 3));
 
-    const isDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
     const material = new THREE.PointsMaterial({
       size: 0.05,
-      color: isDark ? 0xe0a458 : 0xb45309,
+      color: 0x4dd8e0,
       transparent: true,
-      opacity: 0.5,
+      opacity: 0.45,
     });
     const points = new THREE.Points(geometry, material);
     scene.add(points);

@@ -18,6 +18,7 @@ export default function CommandPalette() {
       { label: "Go to: Timeline", hint: "#timeline", action: () => (window.location.hash = "timeline") },
       { label: "Go to: How the pipeline is built", hint: "#pipeline-story", action: () => (window.location.hash = "pipeline-story") },
       { label: "Go to: Projects", hint: "#projects", action: () => (window.location.hash = "projects") },
+      { label: "Go to: Skills", hint: "#skills", action: () => (window.location.hash = "skills") },
       { label: "Go to: Now", hint: "#now", action: () => (window.location.hash = "now") },
       { label: "Go to: About", hint: "#about", action: () => (window.location.hash = "about") },
       {

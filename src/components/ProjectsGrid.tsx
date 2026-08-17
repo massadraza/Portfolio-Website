@@ -1,4 +1,5 @@
 interface Project {
+  date: string;
   title: string;
   tagline: string;
   tags: string[];
@@ -7,27 +8,38 @@ interface Project {
 
 const PROJECTS: Project[] = [
   {
-    title: "Turfgrass Newsletter Pipeline",
-    tagline: "Multi-agent automated weekly newsletter with a fungicide-timing section.",
-    tags: ["n8n", "Python", "LLM agents"],
+    date: "Mar 2026 — Present",
+    title: "Data Analytics & AI Skills Playbook",
+    tagline:
+      "32-skill AI-assisted engineering library across 8 domains, cutting pre-ship review time 95% and closing a fact-checking gap in a production LangGraph pipeline.",
+    tags: ["LLM Prompt Engineering", "Claude Code", "Python"],
   },
   {
-    title: "Other Projects",
-    tagline: "More on GitHub.",
-    tags: ["various"],
-    href: "https://github.com/your-username",
+    date: "Jan 2026",
+    title: "StudyBuddy",
+    tagline:
+      "Multi-agent tutoring system: 6 specialized LangGraph agents over a pgvector semantic search pipeline, exposing 5 REST route groups with JWT/OAuth auth.",
+    tags: ["React", "TypeScript", "FastAPI", "LangGraph", "pgvector"],
+  },
+  {
+    date: "",
+    title: "More on GitHub",
+    tagline: "Additional projects, experiments, and coursework.",
+    tags: ["github.com/massadraza"],
+    href: "https://github.com/massadraza",
   },
 ];
 
 export default function ProjectsGrid() {
   return (
     <section id="projects" className="section">
-      <p className="section-eyebrow">More work</p>
-      <h2>Other projects</h2>
+      <p className="section-eyebrow">Projects</p>
+      <h2>What I&rsquo;ve been building</h2>
       <div className="project-grid">
         {PROJECTS.map((p) => {
           const content = (
             <>
+              {p.date && <span className="project-card-date">{p.date}</span>}
               <h3>{p.title}</h3>
               <p>{p.tagline}</p>
               <ul className="project-tags">
