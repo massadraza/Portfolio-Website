@@ -38,7 +38,7 @@ const NODES: NodeSpec[] = [
 export default function DagHero() {
   return (
     <div className="dag-hero">
-      <svg viewBox="0 0 760 220" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Animated diagram of the 19-node LangGraph pipeline">
+      <svg viewBox="0 0 760 220" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Animated diagram of the 33-node LangGraph pipeline">
         {IDLE_EDGES.map((d) => (
           <path key={d} className="dag-edge" d={d} />
         ))}
@@ -58,7 +58,7 @@ export default function DagHero() {
           RETRIEVE
         </text>
         <text className="dag-label" x="320" y="14" textAnchor="middle">
-          10 LLM AGENTS
+          11 LLM AGENTS
         </text>
         <text className="dag-label" x="460" y="214" textAnchor="middle">
           FAULT-CHECK
@@ -72,7 +72,7 @@ export default function DagHero() {
       </svg>
       <div className="status-line">
         <span className="status-dot" />
-        pipeline status — nominal — 19 nodes active
+        pipeline status — nominal — 33 nodes active
       </div>
     </div>
   );

@@ -1,8 +1,17 @@
+import Image from "next/image";
+
 export default function About() {
   return (
     <section id="about" className="section">
-      <p className="section-eyebrow">About</p>
-      <h2>Why turfgrass pathology, of all things</h2>
+      <div className="about-header">
+        <div className="about-photo">
+          <Image src="/headshot.jpg" alt="Massad Raza" width={112} height={112} />
+        </div>
+        <div>
+          <p className="section-eyebrow">About</p>
+          <h2>Why turfgrass pathology, of all things</h2>
+        </div>
+      </div>
       <p className="about-text">
         I&rsquo;m a Computer Science and Data Science student at Rutgers. Most of my
         classmates&rsquo; portfolio projects are recommendation engines or chatbots — mine

@@ -2,7 +2,7 @@ const NOW_ITEMS = [
   {
     label: "Rutgers Turfgrass Pathology Lab",
     detail:
-      "Software Engineer & ML Research Assistant — running the 19-node LangGraph pipeline in production and expanding the dollar spot training dataset with new 2026 season field data.",
+      "Software Engineer & ML Research Assistant — running the 33-node LangGraph pipeline in production and expanding the dollar spot training dataset with new 2026 season field data.",
   },
   {
     label: "Break Through Tech — Cornell Tech",

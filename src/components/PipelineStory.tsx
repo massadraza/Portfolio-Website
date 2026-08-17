@@ -4,16 +4,16 @@ import { useEffect, useRef, useState } from "react";
 
 const STEPS = [
   {
-    stat: "19",
+    stat: "33",
     unit: "node DAG",
     title: "Orchestrate the pipeline with LangGraph",
-    body: "A 19-node Python/LangGraph pipeline runs 10 parallel LLM agents (Anthropic + OpenAI APIs) across weather, pest, herbicide, and news domains, cutting 5–10 hours of manual research and writing per week.",
+    body: "A 33-node Python/LangGraph pipeline runs an 11-agent AI system (Anthropic + OpenAI APIs) across weather, pest, herbicide, and news domains, cutting 5–10 hours of manual research and writing per week.",
   },
   {
     stat: "React + FastAPI",
     unit: "subscriber platform",
     title: "Build the subscriber-facing surface",
-    body: "A React/TypeScript frontend talks to a FastAPI backend for the newsletter signup flow — an admin dashboard and automated SendGrid confirmation emails, backed by PostgreSQL, eligible for 11,000+ ZIP codes across the Northeast and Midwest.",
+    body: "A React/TypeScript frontend talks to a FastAPI backend for the newsletter signup flow — an admin dashboard and automated SendGrid confirmation emails, backed by PostgreSQL, eligible for 6,800+ ZIP codes across the Northeast and Midwest.",
   },
   {
     stat: "0",
@@ -60,7 +60,7 @@ export default function PipelineStory() {
   return (
     <section id="pipeline-story" className="section model-story">
       <p className="section-eyebrow">How the pipeline is built</p>
-      <h2>A 19-node LangGraph system, end to end</h2>
+      <h2>A 33-node LangGraph system, end to end</h2>
 
       <div className="model-story-layout">
         <div className="model-story-steps">

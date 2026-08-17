@@ -2,7 +2,7 @@ const MILESTONES = [
   {
     date: "Nov 2025",
     title: "ML Research Assistant, Rutgers Turfgrass Pathology Lab",
-    detail: "Built a two-stage hybrid ensemble (Random Forest + XGBoost/LightGBM) to outperform the Smith-Kerns baseline — 93.8% recall / 0.987 AUC on a held-out test season.",
+    detail: "Built a two-stage hybrid ensemble (Random Forest + XGBoost/LightGBM) to outperform the Smith-Kerns baseline — 97% of real disease cases caught, 0.987 AUC on a held-out test season.",
     href: "#about",
   },
   {
@@ -14,7 +14,7 @@ const MILESTONES = [
   {
     date: "Mar 2026",
     title: "AI/ML Fellow, Break Through Tech — Cornell Tech",
-    detail: "Selected from 4,000+ applicants. Classified 13,200+ NYC Airbnb listings via a tuned Decision Tree / Neural Network comparison — 82.4% accuracy.",
+    detail: "Selected from 4,000+ applicants. Classified 13,200+ NYC Airbnb listings via a tuned Decision Tree / Neural Network comparison — 82.8% accuracy.",
     href: "#now",
   },
   {
@@ -26,7 +26,7 @@ const MILESTONES = [
   {
     date: "Apr 2026",
     title: "Software Engineer, Rutgers Turfgrass Pathology Lab",
-    detail: "Architecting the 19-node LangGraph pipeline behind the lab's weekly newsletter — 10 parallel LLM agents, live in 11,000+ ZIP codes.",
+    detail: "Automating the lab's weekly newsletter via a 33-node LangGraph pipeline and an 11-agent AI system, cutting research time 95% for superintendents across 6,800+ ZIP codes in the Northeast and Midwest.",
     href: "#pipeline-story",
   },
   {
