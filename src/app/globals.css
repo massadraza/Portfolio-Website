@@ -409,6 +409,7 @@ h3 {
 .section {
   padding: 48px 0;
   border-top: 1px solid var(--line);
+  scroll-margin-top: 76px;
 }
 
 .section-eyebrow {
